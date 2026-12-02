@@ -1,10 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:getwidget/components/button/gf_button.dart';
-import 'package:getwidget/shape/gf_button_shape.dart';
-import 'package:getwidget/size/gf_size.dart';
 import 'package:google_fonts/google_fonts.dart';
-import 'package:gtech_academy/moduls/login/login_screen/login_screen.dart';
 import '../welcome_controller/welcome_controller.dart';
 
 class WelcomeScreen extends GetWidget<WelcomeController> {

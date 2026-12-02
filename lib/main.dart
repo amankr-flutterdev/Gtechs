@@ -1,10 +1,12 @@
 import 'package:flutter/material.dart';
-import 'package:get/get_navigation/src/root/get_material_app.dart';
-import 'package:gtech_academy/routes/app_pages.dart';
-import 'package:gtech_academy/routes/app_routes.dart';
+import 'package:get/get.dart';
+import 'package:get_storage/get_storage.dart';
+import 'routes/app_pages.dart';
+import 'routes/app_routes.dart';
 
-
-void main() {
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await GetStorage.init();
   runApp(const MyApp());
 }
 
@@ -15,7 +17,7 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return GetMaterialApp(
       debugShowCheckedModeBanner: false,
-      initialRoute: Routes.splash,
+      initialRoute: Routes.nav,
       getPages: AppPages.page,
     );
   }
